@@ -150,5 +150,6 @@ nav:
       - Newsletter:
           - Prompt Academy: newsletter/index.md
           - 'Issue #001: Ask it twice': newsletter/001.md
+          - 'Issue #002: Give your agent a smaller job': newsletter/002.md
       - About: about.md
   - AI & Technology Services: consulting.md

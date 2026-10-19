@@ -55,4 +55,5 @@ A practical example, a question worth checking, or an update to a guide. Read th
 
 ## The archive
 
+- [Issue #002: Give your agent a smaller job](002.md) · October 19, 2026
 - [Issue #001: Ask it twice](001.md) · August 2026
