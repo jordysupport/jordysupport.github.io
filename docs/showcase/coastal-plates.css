@@ -1,0 +1,35 @@
+@import url('./portfolio-stage.css');
+.coastal-plates,.coastal-plate{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.coastal-plates{z-index:3}
+.coastal-plate[hidden]{display:none}
+.plate-space,.monitor-glass{position:absolute;transform-origin:0 0}
+.plate-picture,.plate-photo{display:block;width:100%;height:100%}
+.monitor-glass{left:0;top:0;overflow:hidden;background:#101717;backface-visibility:hidden}
+.monitor-playback{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.monitor-web{box-sizing:border-box;display:grid;grid-template:repeat(2,minmax(0,1fr)) / repeat(4,minmax(0,1fr));padding:19px;gap:12px;background:linear-gradient(143deg,#556057,#2c3b34 43%,#14221d)}
+.monitor-web img{display:block;width:100%;height:100%;object-fit:cover;object-position:0 0;border:2px solid #9a9b7d}
+.monitor-web::after,.monitor-film::after{content:"";position:absolute;inset:0;pointer-events:none}
+.monitor-web::after{background:linear-gradient(116deg,#ffd9ad31,transparent 51%,#88ac9f13 83%,#e7dfab24)}
+.monitor-film{filter:saturate(.85) brightness(.9) contrast(.94)}
+.monitor-film::after{background:linear-gradient(141deg,#fae7b209,transparent 59%,#c1d3cb18)}
+
+
+.monitor-portal{position:absolute;left:0;top:0;width:768px;height:500px;transform-origin:0 0;overflow:hidden;pointer-events:none}
+.monitor-portal[hidden]{display:none}
+.portal-channel{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.monitor-portal::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:var(--surface-glare,0);background:linear-gradient(120deg,#f9deb54a,transparent 65%,#88a79722)}
+.contact-plane { position:absolute;top:0;left:0;transform-origin:0 0;pointer-events:none; }
+.contact-sunset { display:block;width:100%;height:100%;max-width:none; }
+.contact-water {
+  --water-height:calc(100% * 486 / 941);
+  --water-mask:url('./media/contact-water-mask.png');
+  position:absolute;left:0;bottom:0;width:100%;height:var(--water-height);
+  object-fit:fill;pointer-events:none;opacity:0;
+  -webkit-mask:var(--water-mask) center / 100% 100% no-repeat;
+  mask:var(--water-mask) center / 100% 100% no-repeat;
+}
+.contact-water[data-playing] { opacity:1; }
+.contact-plane[data-portrait] .contact-water {
+  --water-height:calc(100% * 690 / 1672);
+  --water-mask:url('./media/contact-water-mask-portrait.png');
+}

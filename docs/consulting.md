@@ -15,6 +15,8 @@ We focus on agentic AI: setting up AI that can use tools and work through useful
 
 </div>
 
+[Explore our work](../showcase/)
+
 ## How we can help
 
 - **AI agents and automation.** Build workflows for research, documents, and repetitive tasks using software that fits how you work.
