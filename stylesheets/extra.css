@@ -879,6 +879,23 @@
 .md-typeset .note-part p, .md-typeset .note-part ul { margin: 0.25rem 0 0; font-size: 0.78rem; }
 .md-typeset .note-part li { margin-bottom: 0; }
 .worked-note > a { display: inline-block; margin-top: 0.6rem; font-size: 0.78rem; font-weight: 600; }
+.home-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  margin: 2rem 0;
+  background: var(--js-panel);
+  border: 1px solid var(--js-border);
+  scroll-margin-top: 5.5rem;
+}
+.home-showcase-copy { padding: clamp(1.35rem, 3.5vw, 3rem); }
+.md-typeset .home-showcase h2 { margin: 0; font-size: clamp(1.65rem, 3vw, 2.4rem); line-height: 1.12; }
+.md-typeset .home-showcase p { max-width: 42ch; margin: 0.85rem 0 1.2rem; }
+.home-showcase img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 65% center; }
+@media screen and (max-width: 52rem) {
+  .home-showcase { grid-template-columns: 1fr; }
+  .home-showcase img { grid-row: 1; height: auto; }
+}
 .task-list { border-top: 1px solid var(--js-border); }
 .md-typeset .task-row {
   display: grid;
