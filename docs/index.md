@@ -32,6 +32,15 @@ Start with one small task. The guides, examples, and downloads are free, with no
 
 </div>
 
+<section class="home-showcase" id="showcase" aria-labelledby="showcase-title">
+  <div class="home-showcase-copy">
+    <h2 id="showcase-title">The Jordy Support showcase</h2>
+    <p>Tour eight websites we manage and see how we put AI agents to work. Follow a cabinet quote from request to review or a video from script to YouTube.</p>
+    <a class="md-button md-button--primary" href="/showcase/">View the showcase</a>
+  </div>
+  <img src="/showcase/media/showcase-share.jpg" width="1200" height="630" loading="lazy" decoding="async" alt="A brass spyglass overlooks a Southwest Florida mangrove channel.">
+</section>
+
 ## What do you want to get done?
 
 <div class="task-list">
