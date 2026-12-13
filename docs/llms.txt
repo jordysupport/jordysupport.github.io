@@ -13,11 +13,13 @@
 ## Practice
 
 - [Prompting](https://jordysupport.com/prompting/): Clear tasks, source material, and review criteria.
-- [Playbooks](https://jordysupport.com/playbooks/): Four repeatable tasks with examples and free ZIPs.
+- [Playbooks](https://jordysupport.com/playbooks/): Six repeatable tasks with examples and free ZIPs.
 - [Automation](https://jordysupport.com/automation/): Plan, test, and monitor recurring work.
 - [Troubleshooting](https://jordysupport.com/troubleshooting/): Investigate problems in order.
 
 ## More
+
+- [Showcase](https://jordysupport.com/showcase/): Interactive tour of client websites, sample automations, GIS tools, and video production.
 
 - [Downloads](https://jordysupport.com/downloads/): Playbooks, VALE, and self-hosted TUSK.
 - [VALE](https://jordysupport.com/vale/): Windows voice assistant with local speech processing; reply privacy depends on the configured AI backend.

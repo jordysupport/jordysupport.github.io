@@ -1,0 +1,90 @@
+{
+  "cruz": {
+    "name": "Cruz Developments",
+    "sector": "Custom homes and remodeling",
+    "url": "https://www.cruzdevelopments.net/",
+    "hook": "Take the roof off.",
+    "problem": "A floor plan gives a family the dimensions of a kitchen. It takes some imagination to picture the view from the stove into the great room.",
+    "solution": "We built a 3D Florida home visitors can turn, open up, and walk through. They can even try different cabinet finishes in the same kitchen.",
+    "explore": "Load the model, head inside, and try deep green cabinets.",
+    "deepUrl": "https://www.cruzdevelopments.net/showhome",
+    "action": "Tour the home"
+  },
+  "pcm": {
+    "name": "Precision Cabinetry & Millworks",
+    "sector": "Cabinetry and millwork",
+    "url": "https://www.mypcm.net/",
+    "hook": "Can you match this trim?",
+    "problem": "A homeowner replacing a piece of moulding might have a photo and a tape measure. A carpenter ordering the same material might have a detailed cut list.",
+    "solution": "We paired examples from the shop with a guide to available materials. One inquiry form accepts a photo or drawing alongside measurements, material preferences, and timing.",
+    "explore": "See where a closeup of the original trim fits into a request.",
+    "deepUrl": "https://www.mypcm.net/#contact",
+    "action": "See the shop form"
+  },
+  "pansy": {
+    "name": "Sister Pansy’s Kitchen",
+    "sector": "Caribbean catering",
+    "url": "https://sisterpansyskitchen.com/",
+    "hook": "Pick the dishes. Keep the list.",
+    "problem": "Planning food for a family gathering starts with a tempting menu. By the time someone writes to the chef, they have to remember every dish the family picked.",
+    "solution": "We made the menu itself a starting point for a catering request. Guests select dishes as they browse, and those choices follow them into their message to Pansy.",
+    "explore": "Pick the jerk chicken and snapper, then open the request to see both.",
+    "deepUrl": "https://sisterpansyskitchen.com/#kitchen-menu",
+    "action": "Build a menu"
+  },
+  "cruman": {
+    "name": "Cruman Air",
+    "sector": "Air conditioning services",
+    "url": "https://crumanair.com/",
+    "hook": "One bedroom is always warm.",
+    "problem": "Someone calling about a hot bedroom can describe the problem perfectly well without knowing whether the cause is a duct, a thermostat, or the AC unit.",
+    "solution": "We gave airflow its own place on the service form. Visitors can identify the property type and describe which rooms feel different and when the trouble started.",
+    "explore": "Choose “Ductwork or airflow” and read the questions below the form.",
+    "deepUrl": "https://crumanair.com/contact/",
+    "action": "Explore service options"
+  },
+  "permits": {
+    "name": "Build Fast Permits",
+    "sector": "Florida permit services",
+    "url": "https://buildfastpermits.com/",
+    "hook": "Which date actually matters?",
+    "problem": "A contractor needs an application filed by Friday. A property owner wants to know when work can begin. A single deadline field could mean either.",
+    "solution": "We ask when the application needs to be submitted. A review step gathers that answer with the city or county, project details, and drawings before anything goes to the team.",
+    "explore": "Choose “By a specific date” to see how the form handles timing.",
+    "deepUrl": "https://buildfastpermits.com/#inquiry",
+    "action": "Explore permit intake"
+  },
+  "swfl": {
+    "name": "SWFL Report",
+    "sector": "Local news and maps",
+    "url": "https://swflreport.com/",
+    "hook": "Where should we go this weekend?",
+    "problem": "A reader knows the name of a nearby town and wants a trail close to the water. Searching news headlines is a slow way to plan that outing.",
+    "solution": "We built a map guide alongside the local editions. Readers can narrow places by area or category, switch to a list, and open a pin for directions and related coverage.",
+    "explore": "Search for a town, pick a pin, then switch to the list.",
+    "deepUrl": "https://swflreport.com/explore/",
+    "action": "Explore the coast"
+  },
+  "tusk": {
+    "name": "TUSK",
+    "sector": "Web studio software",
+    "url": "https://tuskcrm.com/",
+    "hook": "Follow one lead to the invoice.",
+    "problem": "A designer can spot a local business that needs a better website. The harder part is keeping the research, preview, and next conversation together across a busy week.",
+    "solution": "We organized the product walkthrough around one sale. It shows where a website report and homepage mockup enter the pitch, then follows the lead into a project and invoice.",
+    "explore": "Follow the three stages and look for the handoff from prospect to client.",
+    "deepUrl": "https://tuskcrm.com/#how",
+    "action": "See the walkthrough"
+  },
+  "jordy": {
+    "name": "JordySupport",
+    "sector": "AI education",
+    "url": "https://jordysupport.com/",
+    "hook": "Turn a task into a prompt.",
+    "problem": "A blank chat window offers few clues about what to include. A beginner might ask for a recommendation and forget to mention the deadline that decides it.",
+    "solution": "We built an editable prompt alongside the guides. Pick an example, change the task, constraints, or output, and watch the wording change before copying it into your own tool.",
+    "explore": "Try the research example and change the print deadline from Friday to Monday.",
+    "deepUrl": "/prompting/prompt-builder/",
+    "action": "Build a prompt"
+  }
+}

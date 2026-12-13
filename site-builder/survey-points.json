@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Charlotte Harbor",
+    "lat": 26.9284,
+    "lon": -82.0773,
+    "x": 324.0,
+    "y": 298.0,
+    "zone": "OPEN WATER",
+    "subtype": null,
+    "femaUrl": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query?where=1%3D1&geometry=-82.0773%2C26.9284&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=FLD_ZONE%2CZONE_SUBTY&returnGeometry=false&f=json",
+    "elevationFt": null,
+    "usgsUrl": "https://epqs.nationalmap.gov/v1/json?x=-82.0773&y=26.9284&wkid=4326&units=Feet&includeDate=true"
+  },
+  {
+    "name": "Port Charlotte Beach Park",
+    "lat": 26.96216,
+    "lon": -82.11036,
+    "x": 133.4,
+    "y": 79.6,
+    "zone": "AE",
+    "subtype": "COASTAL FLOODPLAIN",
+    "femaUrl": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query?where=1%3D1&geometry=-82.11036%2C26.96216&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=FLD_ZONE%2CZONE_SUBTY&returnGeometry=false&f=json",
+    "elevationFt": 6.0,
+    "usgsUrl": "https://epqs.nationalmap.gov/v1/json?x=-82.11036&y=26.96216&wkid=4326&units=Feet"
+  },
+  {
+    "name": "Laishley Park",
+    "lat": 26.9390637,
+    "lon": -82.0496804,
+    "x": 483.3,
+    "y": 229.0,
+    "zone": "AE",
+    "subtype": "COASTAL FLOODPLAIN",
+    "femaUrl": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query?where=1%3D1&geometry=-82.0496804%2C26.9390637&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=FLD_ZONE%2CZONE_SUBTY&returnGeometry=false&f=json",
+    "elevationFt": 4.3,
+    "usgsUrl": "https://epqs.nationalmap.gov/v1/json?x=-82.0496804&y=26.9390637&wkid=4326&units=Feet&includeDate=true"
+  }
+]

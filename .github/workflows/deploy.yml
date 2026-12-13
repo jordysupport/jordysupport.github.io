@@ -13,12 +13,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          fetch-depth: 0
-      - uses: actions/setup-python@v5
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: site-builder/package-lock.json
+      - run: npm ci
+        working-directory: site-builder
+      - run: npm run build
+        working-directory: site-builder
+      - run: npm run verify
+        working-directory: site-builder
+      - uses: peaceiris/actions-gh-pages@v4
         with:
-          python-version: "3.12"
-          cache: pip
-      - run: pip install -r requirements.txt
-      - run: mkdocs build --strict
-      - run: mkdocs gh-deploy --force
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          keep_files: false

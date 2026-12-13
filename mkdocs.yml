@@ -7,7 +7,7 @@ edit_uri: edit/main/docs/
 
 copyright: >-
   Jordy Support. Free guides and downloads.
-  <a href="https://ko-fi.com/support_jordy">Support on Ko-fi</a> ·
+  <a href="https://ko-fi.com/support_jordy">Support on Ko-fi</a> Â·
   <a href="https://linktr.ee/jordy_support">All links</a>
 
 theme:
@@ -122,11 +122,15 @@ nav:
           - Repurpose Content: playbooks/content-repurpose.md
           - Process a Meeting: playbooks/meeting-follow-up.md
           - Build a Knowledge Base: playbooks/knowledge-base.md
+          - Sort Inquiries: playbooks/sort-inquiries.md
+          - Review a Homepage: playbooks/website-review.md
           - Examples:
               - Research Brief: playbooks/research-brief-example.md
               - Content Repurpose: playbooks/content-repurpose-example.md
               - Meeting Follow-Up: playbooks/meeting-follow-up-example.md
               - Knowledge Base: playbooks/knowledge-base-example.md
+              - Sort Inquiries: playbooks/sort-inquiries-example.md
+              - Review a Homepage: playbooks/website-review-example.md
       - Automation:
           - Automation Basics: automation/index.md
           - Plan a Workflow: automation/workflow-blueprint.md

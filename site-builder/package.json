@@ -1,0 +1,15 @@
+{
+  "name": "jordysupport-site-builder",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "verify": "node verify.cjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "fflate": "^0.8.4",
+    "js-yaml": "^4.1.0",
+    "lucide-static": "^1.90.0",
+    "marked": "^15.0.0"
+  }
+}

@@ -18,6 +18,8 @@ Each ZIP contains a playbook and installation instructions. Save it in your note
 | [Content Repurpose](../playbooks/content-repurpose.md) | Adapting your source material into new drafts |
 | [Meeting Follow-Up](../playbooks/meeting-follow-up.md) | Extracting decisions, tasks, and open questions |
 | [Knowledge Base](../playbooks/knowledge-base.md) | Organizing documents into a reference library |
+| [Sort Inquiries](../playbooks/sort-inquiries.md) | Turning customer messages into a clear review queue |
+| [Website Review](../playbooks/website-review.md) | Finding unclear opening copy and missing visitor answers |
 
 ## Software
 

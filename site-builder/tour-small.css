@@ -1,0 +1,160 @@
+@media(max-width:1024px){
+ .t-bottom{gap:23px}
+ .t-arrows{gap:8px}
+ .t-copy{max-width:56%}
+ .t-copy h1,.t-copy h2{font-size:min(7.9vw,11.5vh)}
+ .t-copy p{font-size:17px;max-width:39vw}
+ .t-controls{gap:17px}
+ .t-controls .t-cta{font-size:15px;min-height:49px;padding:12px 20px;gap:16px}
+ .t-scroll-cue{font-size:13px}
+ .t-chapter{gap:6px}
+ .t-trail button{font-size:12px}
+ .t-sites{grid-template-columns:repeat(8,110px);padding-bottom:12px;overflow:auto;scroll-padding-inline:6px}
+ .t-devices{width:100%;margin:14px 0}
+ .t-project{grid-template-columns:1.1fr 1fr;align-items:start}
+ .t-case-text p{font-size:15px}
+ .t-mobile .t-shot{aspect-ratio:1.1}
+}
+@media(max-aspect-ratio:1.07/1) and (min-height:521px),(max-width:720px) and (min-height:521px){
+ .tour{--g:5.4vw}
+ .t-top{top:max(14px,env(safe-area-inset-top))}
+ .t-logo{font-size:clamp(20px,4.8vw,26px);gap:6px}
+ .t-utils{gap:8px}
+ .t-utils button{min-height:39px;font-size:13px;padding:0 13px;gap:7px}
+ .t-utils .t-circle,.t-utils .t-sound{width:40px;padding:0;height:40px}
+ .t-sound span{display:none}
+ .t-scene{align-items:end;padding-bottom:clamp(93px,12.7dvh,162px)}
+ .t-copy{padding-inline:var(--g);max-width:100%;margin:0;width:100%}
+ .t-copy h1,.t-copy h2{font-size:clamp(42px,min(11vw,6.9dvh),78px);line-height:.99}
+ .t-copy :is(h1,h2) br{display:none}
+ .t-copy em{margin-left:.18em}
+ .t-copy p{font-size:clamp(15px,2.1dvh,19px);max-width:38em;margin:1.55dvh 0 2.35dvh;line-height:1.43}
+ .t-scroll-cue{font-size:13px}
+ .t-scroll-cue svg{display:none}
+ .t-scene .t-view{height:62%;top:2%}
+ .t-scene .t-art{object-position:77% 48%}
+ .t-scene:not(.ts-0,.ts-5) .t-art{height:90%;object-position:79% 50%;mask-image:linear-gradient(transparent,#000 11%,#000 69%,transparent 94%)}
+ .t-scene.ts-3 .t-art{object-position:65% 50%}
+ .t-scene.ts-4 .t-art{object-position:67% 50%}
+ .t-scene .t-shade{background:linear-gradient(0deg,#03152a 0%,#03152a 37%,#03152ad4 46%,transparent 60%,transparent 84%,#03152af2 100%)}
+ .t-scene .t-hotspot{left:68%;top:31%}
+ .t-scene.ts-1 .t-hotspot,.t-scene.ts-2 .t-hotspot{left:53%;top:33%}
+ .t-scene.ts-3 .t-hotspot,.t-scene.ts-4 .t-hotspot{left:50%;top:36%}
+ .t-hotspot strong{display:none}
+ .t-hotspot{width:46px;height:46px}
+ .t-label{font-size:11.5px;gap:8px;margin-bottom:1.45dvh}
+ .t-bottom{bottom:calc(14px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;gap:16px;border-top:1px solid #91aec253;padding-top:11px}
+ .t-chapter{font-size:12px}
+ .t-no{font-size:24px}
+ .t-arrows .t-circle{width:40px;min-height:40px;height:40px}
+ .t-trail{height:42px;min-width:0}
+ .t-trail button{height:42px}
+ .t-trail button span{display:none}
+ .t-trail button i{top:16px}
+ .t-wire{top:20px}
+}
+@media(max-width:620px) and (min-height:521px){
+ .t-copy :is(h1,h2) br{display:initial}
+ .t-copy em{margin-left:0}
+ .t-copy h1,.t-copy h2{font-size:clamp(40px,min(13vw,6.97dvh),66px)}
+ .t-controls{gap:14px}
+ .t-controls .t-cta{gap:13px;padding:12px 19px;min-height:46px}
+ .t-copy p{font-size:clamp(15px,min(4.05vw,2.05dvh),18px)}
+ .t-copy{filter:drop-shadow(0 2px 6px #0211278c)}
+ .t-scene .t-view{height:58%}
+ .t-scene .t-shade{background:linear-gradient(0deg,#03152a 0%,#03152a 39%,#03152aa1 48%,transparent 62%,transparent 84%,#03152af7 100%)}
+}
+@media(max-width:455px){
+ .t-directory svg.lucide{display:none}
+ .t-scroll-cue{display:none}
+ .t-arrows .t-circle{width:37px;height:37px;min-height:37px}
+ .t-top,.t-bottom{inset-inline:4.7vw}
+ .t-utils{gap:6px}
+ .t-bottom{gap:13px}
+ .t-logo svg.lucide{width:22px}
+}
+@media(max-width:364px){
+ .t-logo{font-size:17px}
+ .t-logo svg.lucide{width:19px}
+ .t-utils .t-directory{white-space:nowrap;padding:0 8px}
+ .t-utils{gap:4px}
+ .t-utils .t-circle,.t-utils .t-sound{width:35px;height:35px;min-height:35px}
+ .t-utils button{min-height:35px;font-size:12px;padding:0 10px}
+ .t-no{font-size:21px}
+ .t-arrows{gap:4px}
+ .t-bottom{gap:6px;inset-inline:4vw}
+ .t-trail button{min-width:24px}
+}
+@media(min-height:521px) and (max-height:726px) and (max-aspect-ratio:1.07/1){
+ .t-label{display:none}
+ .t-scene{padding-bottom:86px}
+ .t-copy h1,.t-copy h2{font-size:min(7dvh,12.5vw)}
+ .t-copy p{font-size:14px;line-height:1.35;margin:10px 0 14px}
+ .t-controls .t-cta{min-height:42px;font-size:14px;padding:11px 17px}
+ .t-scene .t-view{height:55%}
+ .t-hotspot{width:40px;height:40px}
+ .t-bottom{bottom:10px}
+}
+@media(max-height:520px),(min-aspect-ratio:1.07/1) and (max-height:600px){
+ .tour{--g:4.5vw}
+ .t-top{top:10px}
+ .t-bottom{bottom:9px;gap:16px}
+ .t-utils{gap:7px}
+ .t-logo{font-size:19px}
+ .t-arrows .t-circle,.t-utils button{min-height:35px;height:35px;font-size:13px}
+ .t-arrows .t-circle,.t-utils .t-circle,.t-utils .t-sound{width:35px;padding:0}
+ .t-sound span,.t-label,.t-scroll-cue{display:none}
+ .t-copy h1,.t-copy h2{font-size:min(6.35vw,11.4dvh)}
+ .t-copy{margin:0;padding-top:1vh;max-width:56%}
+ .t-copy p{max-width:43vw;line-height:1.32;margin:2.3vh 0 3.5vh;font-size:clamp(12px,1.85vw,16px)}
+ .t-controls .t-cta{min-height:37px;font-size:14px;padding:10px 16px;gap:10px}
+ .t-trail button{font-size:11px}
+ .t-trail button span{margin-top:23px}
+ .t-trail{height:36px}
+ .t-no{font-size:23px}
+ .t-chapter{font-size:12px}
+ .t-trail button i{top:9px}
+ .t-wire{top:5px}
+ .t-banner .t-label{display:flex}
+}
+@media(max-height:520px) and (max-width:710px){
+ .t-trail button span{display:none}
+ .t-trail button i{top:21px}
+ .t-wire{top:17px}
+ .t-copy p{font-size:12px}
+}
+@media(max-width:760px){
+ .t-panel{width:95vw;max-height:94dvh;border-radius:17px}
+ .t-bar{padding:10px 15px}
+ .t-bar h2{font-size:23px}
+ .t-bar .t-circle{width:37px;height:37px}
+ .t-pane{padding:17px}
+ .t-project,.t-cinema,.t-geo,.t-feature{grid-template-columns:minmax(0,1fr);gap:21px}
+ .t-sites{grid-template-columns:repeat(8,98px);gap:5px;padding-bottom:8px}
+ .t-sites span{font-size:11px}
+ .t-devices button,.t-tabs button,.t-pipe button{font-size:13px;gap:6px;padding:8px 10px}
+ .t-devices .t-case-count button{width:34px}
+ .t-case-count span{padding:0}
+ .t-devices button svg{width:15px}
+ .t-devices>div{gap:5px}
+ .t-mobile .t-shot{aspect-ratio:1.21}
+ .t-shots img{max-height:35dvh}
+ .t-zoom img.t-wide{width:max(980px,151dvh);max-width:none;min-height:100%;object-fit:contain}
+ .t-zoom img.t-tall{width:100%;min-height:auto}
+ .t-cinema video{height:41dvh}
+ .t-tabs{gap:6px;margin-bottom:14px}
+ .t-tabs button{min-height:39px}
+ .t-pane h3{font-size:27px}
+ .t-pane p{font-size:15px}
+ .t-stations{gap:6px}
+ .t-stations button{padding:6px 9px;min-height:34px;font-size:12px}
+ .t-go{gap:10px}
+ .t-banner{padding:44vw 22px 28px}
+ .t-banner>img{object-position:75% 50%;height:52%}
+ .t-banner:after{background:linear-gradient(0deg,#03152a 48%,transparent 70%)}
+ .t-banner p{max-width:100%;font-size:16px}
+ .t-banner h2{font-size:39px}
+ .t-banner .t-label{font-size:11px}
+}
+@media(max-width:385px){.t-devices button svg:not(.t-case-count *){display:none}.t-devices button{padding:7px 9px}.t-devices .t-case-count button{width:30px}.t-pane{padding:14px}}
+@media(prefers-reduced-motion:reduce){.t-fx,.t-hotspot:before,.t-hotspot:after{display:none}}
